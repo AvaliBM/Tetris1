@@ -22,10 +22,14 @@ void imprimirTablero(unsigned char* tablero, int ancho, int alto)
     {
         for(int j = ancho - 1; j >= 0; j--)
         {
-            if(tablero[i] & (1 << j))
+            if((tablero[i] >> j) & 1)
+            {
                 cout << "#";
+            }
             else
+            {
                 cout << ".";
+            }
         }
 
         cout << endl;
